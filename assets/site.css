@@ -210,3 +210,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:50px 0 40px;margin-top
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* "coming soon" store chip */
+.btn-soon{cursor:default;opacity:.8}
+.btn-soon:hover{transform:none;background:rgba(255,255,255,.08)}
